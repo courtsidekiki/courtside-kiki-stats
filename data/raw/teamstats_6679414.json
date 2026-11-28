@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6679414,
+  "title": "WVB Boxscore",
+  "description": "Cal Poly vs Sacramento St.",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46659",
+      "seoname": "cal-poly",
+      "name6Char": "CALPLY",
+      "nameFull": "California Polytechnic State University",
+      "nameShort": "Cal Poly",
+      "teamName": "Mustangs",
+      "color": "#193E30"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46290",
+      "seoname": "sacramento-st",
+      "name6Char": "SAC ST",
+      "nameFull": "California State University, Sacramento",
+      "nameShort": "Sacramento St.",
+      "teamName": "Hornets",
+      "color": "#115740"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46659,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "102",
+        "kills": "69",
+        "attackErrors": "19",
+        "attackAttempts": "145",
+        "hittingPercentage": "0.345",
+        "assists": "60",
+        "setErrors": "1",
+        "setAttempts": "130",
+        "serviceAces": "10",
+        "serviceErrors": "12",
+        "serveAttempts": "101",
+        "digs": "55",
+        "receptionAttempts": "88",
+        "receptionErrors": "11",
+        "blockSolos": "0",
+        "blockAssists": "10",
+        "blockingErrors": "3",
+        "totalBlocks": "5"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46290,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "95",
+        "kills": "52",
+        "attackErrors": "15",
+        "attackAttempts": "137",
+        "hittingPercentage": "0.270",
+        "assists": "50",
+        "setErrors": "0",
+        "setAttempts": "129",
+        "serviceAces": "11",
+        "serviceErrors": "8",
+        "serveAttempts": "96",
+        "digs": "46",
+        "receptionAttempts": "89",
+        "receptionErrors": "10",
+        "blockSolos": "2",
+        "blockAssists": "6",
+        "blockingErrors": "4",
+        "totalBlocks": "5"
+      }
+    }
+  ]
+}

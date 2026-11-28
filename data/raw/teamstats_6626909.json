@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6626909,
+  "title": "WVB Boxscore",
+  "description": "BYU vs TCU",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46575",
+      "seoname": "byu",
+      "name6Char": "BYU",
+      "nameFull": "Brigham Young University",
+      "nameShort": "BYU",
+      "teamName": "Cougars",
+      "color": "#0047BA"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46507",
+      "seoname": "tcu",
+      "name6Char": "TCU",
+      "nameFull": "Texas Christian University",
+      "nameShort": "TCU",
+      "teamName": "Horned Frogs",
+      "color": "#592D82"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46575,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "99",
+        "kills": "61",
+        "attackErrors": "16",
+        "attackAttempts": "128",
+        "hittingPercentage": "0.352",
+        "assists": "57",
+        "setErrors": "1",
+        "setAttempts": "136",
+        "serviceAces": "6",
+        "serviceErrors": "5",
+        "serveAttempts": "98",
+        "digs": "48",
+        "receptionAttempts": "79",
+        "receptionErrors": "3",
+        "blockSolos": "2",
+        "blockAssists": "21",
+        "blockingErrors": "0",
+        "totalBlocks": "12"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46507,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "87",
+        "kills": "62",
+        "attackErrors": "22",
+        "attackAttempts": "143",
+        "hittingPercentage": "0.280",
+        "assists": "56",
+        "setErrors": "1",
+        "setAttempts": "142",
+        "serviceAces": "3",
+        "serviceErrors": "9",
+        "serveAttempts": "88",
+        "digs": "41",
+        "receptionAttempts": "93",
+        "receptionErrors": "6",
+        "blockSolos": "0",
+        "blockAssists": "15",
+        "blockingErrors": "0",
+        "totalBlocks": "7"
+      }
+    }
+  ]
+}

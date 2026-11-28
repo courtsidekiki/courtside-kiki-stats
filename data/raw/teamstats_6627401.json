@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6627401,
+  "title": "WVB Boxscore",
+  "description": "Pittsburgh vs NC State",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "2ND SET",
+  "status": "I",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "45986",
+      "seoname": "pittsburgh",
+      "name6Char": "PITT",
+      "nameFull": "University of Pittsburgh",
+      "nameShort": "Pittsburgh",
+      "teamName": "Panthers",
+      "color": "#003594"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "45846",
+      "seoname": "north-carolina-st",
+      "name6Char": "NC ST",
+      "nameFull": "North Carolina State University",
+      "nameShort": "NC State",
+      "teamName": "Wolfpack",
+      "color": "#C8102E"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 45986,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "37",
+        "kills": "21",
+        "attackErrors": "2",
+        "attackAttempts": "31",
+        "hittingPercentage": "0.613",
+        "assists": "18",
+        "setErrors": "1",
+        "setAttempts": "32",
+        "serviceAces": "5",
+        "serviceErrors": "1",
+        "serveAttempts": "36",
+        "digs": "16",
+        "receptionAttempts": "15",
+        "receptionErrors": "0",
+        "blockSolos": "2",
+        "blockAssists": "8",
+        "blockingErrors": "0",
+        "totalBlocks": "10"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 45846,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "16",
+        "kills": "12",
+        "attackErrors": "9",
+        "attackAttempts": "38",
+        "hittingPercentage": "0.079",
+        "assists": "11",
+        "setErrors": "0",
+        "setAttempts": "35",
+        "serviceAces": "0",
+        "serviceErrors": "2",
+        "serveAttempts": "17",
+        "digs": "6",
+        "receptionAttempts": "35",
+        "receptionErrors": "5",
+        "blockSolos": "0",
+        "blockAssists": "2",
+        "blockingErrors": "3",
+        "totalBlocks": "2"
+      }
+    }
+  ]
+}

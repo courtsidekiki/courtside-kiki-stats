@@ -1,13 +1,13 @@
 {
-  "inputMD5Sum": "6602eccaa69b733999a1584afe7039c5",
+  "inputMD5Sum": "31198b41720552aac14f78196c607dae",
   "instanceId": "d41d8cd98f00b204e9800998ecf8427e",
-  "updated_at": "2026-11-27 19:46:31",
+  "updated_at": "2026-11-28 18:35:58",
   "games": [
     {
       "game": {
         "gameID": "6625851",
         "away": {
-          "score": "1",
+          "score": "2",
           "names": {
             "char6": "BAYLOR",
             "short": "Baylor",
@@ -25,19 +25,19 @@
             }
           ]
         },
-        "finalMessage": "4TH SET",
+        "finalMessage": "FINAL",
         "title": "Baylor Cincinnati",
         "url": "/game/6625851",
         "network": "",
         "home": {
-          "score": "2",
+          "score": "3",
           "names": {
             "char6": "CINCY",
             "short": "Cincinnati",
             "seo": "cincinnati",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "",
           "description": "",
           "rank": "",
@@ -51,9 +51,9 @@
         "liveVideoEnabled": false,
         "startTime": "1:00 PM ET",
         "startTimeEpoch": "1795802400",
-        "gameState": "live",
+        "gameState": "final",
         "startDate": "11/27/2026",
-        "currentPeriod": "4TH SET",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": "",
         "bracketRound": ""
@@ -81,19 +81,19 @@
             }
           ]
         },
-        "finalMessage": "4TH SET",
+        "finalMessage": "FINAL",
         "title": "North Carolina Miami (FL)",
         "url": "/game/6625923",
         "network": "",
         "home": {
-          "score": "2",
+          "score": "3",
           "names": {
             "char6": "MIAMI",
             "short": "Miami (FL)",
             "seo": "miami-fl",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "",
           "description": "",
           "rank": "",
@@ -107,9 +107,9 @@
         "liveVideoEnabled": false,
         "startTime": "1:00 PM ET",
         "startTimeEpoch": "1795802400",
-        "gameState": "live",
+        "gameState": "final",
         "startDate": "11/27/2026",
-        "currentPeriod": "4TH SET",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": "",
         "bracketRound": ""
@@ -119,7 +119,7 @@
       "game": {
         "gameID": "6627025",
         "away": {
-          "score": "0",
+          "score": "1",
           "names": {
             "char6": "UTAH",
             "short": "Utah",
@@ -137,19 +137,19 @@
             }
           ]
         },
-        "finalMessage": "3RD SET",
+        "finalMessage": "FINAL",
         "title": "Utah UCF",
         "url": "/game/6627025",
         "network": "",
         "home": {
-          "score": "2",
+          "score": "3",
           "names": {
             "char6": "UCF",
             "short": "UCF",
             "seo": "ucf",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "",
           "description": "",
           "rank": "",
@@ -163,9 +163,9 @@
         "liveVideoEnabled": false,
         "startTime": "1:30 PM ET",
         "startTimeEpoch": "1795804200",
-        "gameState": "live",
+        "gameState": "final",
         "startDate": "11/27/2026",
-        "currentPeriod": "3RD SET",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": "",
         "bracketRound": ""
@@ -175,14 +175,14 @@
       "game": {
         "gameID": "6626585",
         "away": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "TXTECH",
             "short": "Texas Tech",
             "seo": "texas-tech",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "",
           "description": "",
           "rank": "",
@@ -193,12 +193,12 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Texas Tech West Virginia",
         "url": "/game/6626585",
         "network": "",
         "home": {
-          "score": "",
+          "score": "1",
           "names": {
             "char6": "WVU",
             "short": "West Virginia",
@@ -219,9 +219,9 @@
         "liveVideoEnabled": false,
         "startTime": "3:00 PM ET",
         "startTimeEpoch": "1795809600",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "11/27/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": "",
         "bracketRound": ""
@@ -231,7 +231,7 @@
       "game": {
         "gameID": "6628234",
         "away": {
-          "score": "",
+          "score": "0",
           "names": {
             "char6": "IOWAST",
             "short": "Iowa St.",
@@ -249,19 +249,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Iowa St. Colorado",
         "url": "/game/6628234",
         "network": "",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "COLO",
             "short": "Colorado",
             "seo": "colorado",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "",
           "description": "",
           "rank": "",
@@ -275,9 +275,9 @@
         "liveVideoEnabled": false,
         "startTime": "3:00 PM ET",
         "startTimeEpoch": "1795809600",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "11/27/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": "",
         "bracketRound": ""
@@ -287,7 +287,7 @@
       "game": {
         "gameID": "6628402",
         "away": {
-          "score": "",
+          "score": "0",
           "names": {
             "char6": "CLEM",
             "short": "Clemson",
@@ -305,19 +305,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Clemson Wake Forest",
         "url": "/game/6628402",
         "network": "",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "WAKE",
             "short": "Wake Forest",
             "seo": "wake-forest",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "",
           "description": "",
           "rank": "",
@@ -331,9 +331,9 @@
         "liveVideoEnabled": false,
         "startTime": "3:00 PM ET",
         "startTimeEpoch": "1795809600",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "11/27/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": "",
         "bracketRound": ""
@@ -343,7 +343,7 @@
       "game": {
         "gameID": "6679413",
         "away": {
-          "score": "",
+          "score": "1",
           "names": {
             "char6": "UCSD",
             "short": "UC San Diego",
@@ -361,19 +361,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "UC San Diego Long Beach St.",
         "url": "/game/6679413",
         "network": "",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "LBSU",
             "short": "Long Beach St.",
             "seo": "long-beach-st",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "",
           "description": "",
           "rank": "",
@@ -387,9 +387,9 @@
         "liveVideoEnabled": false,
         "startTime": "6:00 PM ET",
         "startTimeEpoch": "1795820400",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "11/27/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": "",
         "bracketRound": ""
@@ -399,14 +399,14 @@
       "game": {
         "gameID": "6627540",
         "away": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "KAN ST",
             "short": "Kansas St.",
             "seo": "kansas-st",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "",
           "description": "",
           "rank": "",
@@ -417,12 +417,12 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Kansas St. Arizona",
         "url": "/game/6627540",
         "network": "",
         "home": {
-          "score": "",
+          "score": "2",
           "names": {
             "char6": "ARIZ",
             "short": "Arizona",
@@ -443,9 +443,9 @@
         "liveVideoEnabled": false,
         "startTime": "8:00 PM ET",
         "startTimeEpoch": "1795827600",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "11/27/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": "",
         "bracketRound": ""
@@ -455,7 +455,7 @@
       "game": {
         "gameID": "6626909",
         "away": {
-          "score": "",
+          "score": "1",
           "names": {
             "char6": "TCU",
             "short": "TCU",
@@ -473,19 +473,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "TCU BYU",
         "url": "/game/6626909",
         "network": "",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "BYU",
             "short": "BYU",
             "seo": "byu",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "",
           "description": "",
           "rank": "10",
@@ -499,9 +499,9 @@
         "liveVideoEnabled": false,
         "startTime": "8:30 PM ET",
         "startTimeEpoch": "1795829400",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "11/27/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": "",
         "bracketRound": ""
@@ -511,7 +511,7 @@
       "game": {
         "gameID": "6625756",
         "away": {
-          "score": "",
+          "score": "2",
           "names": {
             "char6": "KANSAS",
             "short": "Kansas",
@@ -529,19 +529,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Kansas Arizona St.",
         "url": "/game/6625756",
         "network": "",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "AZ ST",
             "short": "Arizona St.",
             "seo": "arizona-st",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "",
           "description": "",
           "rank": "9",
@@ -555,9 +555,9 @@
         "liveVideoEnabled": false,
         "startTime": "9:00 PM ET",
         "startTimeEpoch": "1795831200",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "11/27/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": "",
         "bracketRound": ""
@@ -567,7 +567,7 @@
       "game": {
         "gameID": "6679414",
         "away": {
-          "score": "",
+          "score": "1",
           "names": {
             "char6": "SAC ST",
             "short": "Sacramento St.",
@@ -585,19 +585,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Sacramento St. Cal Poly",
         "url": "/game/6679414",
         "network": "",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "CALPLY",
             "short": "Cal Poly",
             "seo": "cal-poly",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "",
           "description": "",
           "rank": "",
@@ -611,9 +611,9 @@
         "liveVideoEnabled": false,
         "startTime": "9:00 PM ET",
         "startTimeEpoch": "1795831200",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "11/27/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": "",
         "bracketRound": ""

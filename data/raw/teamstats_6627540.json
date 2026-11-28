@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6627540,
+  "title": "WVB Boxscore",
+  "description": "Arizona vs Kansas St.",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46211",
+      "seoname": "arizona",
+      "name6Char": "ARIZ",
+      "nameFull": "University of Arizona",
+      "nameShort": "Arizona",
+      "teamName": "Wildcats",
+      "color": "#00205B"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46557",
+      "seoname": "kansas-st",
+      "name6Char": "KAN ST",
+      "nameFull": "Kansas State University",
+      "nameShort": "Kansas St.",
+      "teamName": "Wildcats",
+      "color": "#582C83"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46211,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "105",
+        "kills": "72",
+        "attackErrors": "24",
+        "attackAttempts": "206",
+        "hittingPercentage": "0.233",
+        "assists": "70",
+        "setErrors": "2",
+        "setAttempts": "214",
+        "serviceAces": "4",
+        "serviceErrors": "8",
+        "serveAttempts": "106",
+        "digs": "89",
+        "receptionAttempts": "106",
+        "receptionErrors": "5",
+        "blockSolos": "2",
+        "blockAssists": "16",
+        "blockingErrors": "2",
+        "totalBlocks": "10"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46557,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "110",
+        "kills": "71",
+        "attackErrors": "25",
+        "attackAttempts": "198",
+        "hittingPercentage": "0.232",
+        "assists": "69",
+        "setErrors": "1",
+        "setAttempts": "202",
+        "serviceAces": "5",
+        "serviceErrors": "3",
+        "serveAttempts": "109",
+        "digs": "94",
+        "receptionAttempts": "98",
+        "receptionErrors": "4",
+        "blockSolos": "2",
+        "blockAssists": "18",
+        "blockingErrors": "4",
+        "totalBlocks": "11"
+      }
+    }
+  ]
+}

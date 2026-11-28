@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6628102,
+  "title": "WVB Boxscore",
+  "description": "Boston College vs California",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "2ND SET",
+  "status": "I",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46216",
+      "seoname": "boston-college",
+      "name6Char": "BC",
+      "nameFull": "Boston College",
+      "nameShort": "Boston College",
+      "teamName": "Eagles",
+      "color": "#862633"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "45760",
+      "seoname": "california",
+      "name6Char": "CAL",
+      "nameFull": "University of California, Berkeley",
+      "nameShort": "California",
+      "teamName": "Golden Bears",
+      "color": "#041E42"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46216,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "22",
+        "kills": "11",
+        "attackErrors": "4",
+        "attackAttempts": "33",
+        "hittingPercentage": "0.212",
+        "assists": "10",
+        "setErrors": "0",
+        "setAttempts": "36",
+        "serviceAces": "1",
+        "serviceErrors": "5",
+        "serveAttempts": "23",
+        "digs": "12",
+        "receptionAttempts": "21",
+        "receptionErrors": "1",
+        "blockSolos": "0",
+        "blockAssists": "0",
+        "blockingErrors": "1",
+        "totalBlocks": "0"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 45760,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "28",
+        "kills": "18",
+        "attackErrors": "3",
+        "attackAttempts": "35",
+        "hittingPercentage": "0.429",
+        "assists": "15",
+        "setErrors": "0",
+        "setAttempts": "31",
+        "serviceAces": "1",
+        "serviceErrors": "7",
+        "serveAttempts": "28",
+        "digs": "12",
+        "receptionAttempts": "18",
+        "receptionErrors": "1",
+        "blockSolos": "0",
+        "blockAssists": "2",
+        "blockingErrors": "0",
+        "totalBlocks": "2"
+      }
+    }
+  ]
+}

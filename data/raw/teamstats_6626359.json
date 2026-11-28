@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6626359,
+  "title": "WVB Boxscore",
+  "description": "Notre Dame vs Syracuse",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "1ST SET",
+  "status": "I",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46610",
+      "seoname": "notre-dame",
+      "name6Char": "N DAME",
+      "nameFull": "University of Notre Dame",
+      "nameShort": "Notre Dame",
+      "teamName": "Fighting Irish",
+      "color": "#0C2340"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46126",
+      "seoname": "syracuse",
+      "name6Char": "SYR",
+      "nameFull": "Syracuse University",
+      "nameShort": "Syracuse",
+      "teamName": "Orange",
+      "color": "#DC4405"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46610,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "23",
+        "kills": "16",
+        "attackErrors": "8",
+        "attackAttempts": "54",
+        "hittingPercentage": "0.148",
+        "assists": "15",
+        "setErrors": "0",
+        "setAttempts": "53",
+        "serviceAces": "0",
+        "serviceErrors": "2",
+        "serveAttempts": "23",
+        "digs": "25",
+        "receptionAttempts": "25",
+        "receptionErrors": "1",
+        "blockSolos": "1",
+        "blockAssists": "4",
+        "blockingErrors": "0",
+        "totalBlocks": "5"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46126,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "25",
+        "kills": "14",
+        "attackErrors": "6",
+        "attackAttempts": "45",
+        "hittingPercentage": "0.178",
+        "assists": "14",
+        "setErrors": "1",
+        "setAttempts": "44",
+        "serviceAces": "1",
+        "serviceErrors": "0",
+        "serveAttempts": "25",
+        "digs": "23",
+        "receptionAttempts": "21",
+        "receptionErrors": "0",
+        "blockSolos": "0",
+        "blockAssists": "4",
+        "blockingErrors": "2",
+        "totalBlocks": "4"
+      }
+    }
+  ]
+}
