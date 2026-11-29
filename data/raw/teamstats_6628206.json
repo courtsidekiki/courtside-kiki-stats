@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6628206,
+  "title": "WVB Boxscore",
+  "description": "Florida St. vs Virginia",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46674",
+      "seoname": "florida-st",
+      "name6Char": "FSU",
+      "nameFull": "Florida State University",
+      "nameShort": "Florida St.",
+      "teamName": "Seminoles",
+      "color": "#76253A"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46009",
+      "seoname": "virginia",
+      "name6Char": "UVA",
+      "nameFull": "University of Virginia",
+      "nameShort": "Virginia",
+      "teamName": "Cavaliers",
+      "color": "#232D4B"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46674,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "117",
+        "kills": "72",
+        "attackErrors": "44",
+        "attackAttempts": "197",
+        "hittingPercentage": "0.142",
+        "assists": "63",
+        "setErrors": "1",
+        "setAttempts": "190",
+        "serviceAces": "8",
+        "serviceErrors": "18",
+        "serveAttempts": "117",
+        "digs": "89",
+        "receptionAttempts": "102",
+        "receptionErrors": "2",
+        "blockSolos": "6",
+        "blockAssists": "10",
+        "blockingErrors": "5",
+        "totalBlocks": "11"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46009,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "111",
+        "kills": "45",
+        "attackErrors": "27",
+        "attackAttempts": "170",
+        "hittingPercentage": "0.106",
+        "assists": "38",
+        "setErrors": "0",
+        "setAttempts": "150",
+        "serviceAces": "2",
+        "serviceErrors": "10",
+        "serveAttempts": "111",
+        "digs": "73",
+        "receptionAttempts": "100",
+        "receptionErrors": "8",
+        "blockSolos": "4",
+        "blockAssists": "36",
+        "blockingErrors": "3",
+        "totalBlocks": "22"
+      }
+    }
+  ]
+}
