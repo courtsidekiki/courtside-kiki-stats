@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645190,
+  "title": "WVB Boxscore",
+  "description": "Creighton vs Ball St.",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46664",
+      "seoname": "creighton",
+      "name6Char": "CREIGH",
+      "nameFull": "Creighton University",
+      "nameShort": "Creighton",
+      "teamName": "Bluejays",
+      "color": "#0032A0"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46572",
+      "seoname": "ball-st",
+      "name6Char": "BALLST",
+      "nameFull": "Ball State University",
+      "nameShort": "Ball St.",
+      "teamName": "Cardinals",
+      "color": "#BA0C2F"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46664,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "94",
+        "kills": "56",
+        "attackErrors": "16",
+        "attackAttempts": "154",
+        "hittingPercentage": "0.260",
+        "assists": "52",
+        "setErrors": "0",
+        "setAttempts": "149",
+        "serviceAces": "7",
+        "serviceErrors": "11",
+        "serveAttempts": "93",
+        "digs": "74",
+        "receptionAttempts": "75",
+        "receptionErrors": "2",
+        "blockSolos": "1",
+        "blockAssists": "24",
+        "blockingErrors": "3",
+        "totalBlocks": "13"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46572,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "77",
+        "kills": "48",
+        "attackErrors": "28",
+        "attackAttempts": "162",
+        "hittingPercentage": "0.123",
+        "assists": "45",
+        "setErrors": "0",
+        "setAttempts": "166",
+        "serviceAces": "2",
+        "serviceErrors": "3",
+        "serveAttempts": "78",
+        "digs": "75",
+        "receptionAttempts": "82",
+        "receptionErrors": "7",
+        "blockSolos": "0",
+        "blockAssists": "6",
+        "blockingErrors": "2",
+        "totalBlocks": "3"
+      }
+    }
+  ]
+}

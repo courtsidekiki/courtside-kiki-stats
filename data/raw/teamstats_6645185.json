@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645185,
+  "title": "WVB Boxscore",
+  "description": "Washington vs Toledo",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46759",
+      "seoname": "washington",
+      "name6Char": "WASH",
+      "nameFull": "University of Washington",
+      "nameShort": "Washington",
+      "teamName": "Huskies",
+      "color": "#33006f"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46007",
+      "seoname": "toledo",
+      "name6Char": "TOLEDO",
+      "nameFull": "University of Toledo",
+      "nameShort": "Toledo",
+      "teamName": "Rockets",
+      "color": "#00205B"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46759,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "78",
+        "kills": "49",
+        "attackErrors": "18",
+        "attackAttempts": "127",
+        "hittingPercentage": "0.244",
+        "assists": "44",
+        "setErrors": "1",
+        "setAttempts": "120",
+        "serviceAces": "3",
+        "serviceErrors": "6",
+        "serveAttempts": "76",
+        "digs": "58",
+        "receptionAttempts": "64",
+        "receptionErrors": "2",
+        "blockSolos": "0",
+        "blockAssists": "24",
+        "blockingErrors": "3",
+        "totalBlocks": "24"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46007,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "67",
+        "kills": "40",
+        "attackErrors": "21",
+        "attackAttempts": "130",
+        "hittingPercentage": "0.146",
+        "assists": "35",
+        "setErrors": "0",
+        "setAttempts": "127",
+        "serviceAces": "2",
+        "serviceErrors": "5",
+        "serveAttempts": "69",
+        "digs": "52",
+        "receptionAttempts": "70",
+        "receptionErrors": "3",
+        "blockSolos": "3",
+        "blockAssists": "10",
+        "blockingErrors": "2",
+        "totalBlocks": "13"
+      }
+    }
+  ]
+}

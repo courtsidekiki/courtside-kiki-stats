@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645183,
+  "title": "WVB Boxscore",
+  "description": "Louisville vs Southeast Mo. St.",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46061",
+      "seoname": "louisville",
+      "name6Char": "LOUIS",
+      "nameFull": "University of Louisville",
+      "nameShort": "Louisville",
+      "teamName": "Cardinals",
+      "color": "#EE2722"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46496",
+      "seoname": "southeast-mo-st",
+      "name6Char": "SEMO",
+      "nameFull": "Southeast Missouri State University",
+      "nameShort": "Southeast Mo. St.",
+      "teamName": "Redhawks",
+      "color": "#010101"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46061,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "96",
+        "kills": "55",
+        "attackErrors": "18",
+        "attackAttempts": "138",
+        "hittingPercentage": "0.268",
+        "assists": "49",
+        "setErrors": "0",
+        "setAttempts": "131",
+        "serviceAces": "6",
+        "serviceErrors": "8",
+        "serveAttempts": "95",
+        "digs": "58",
+        "receptionAttempts": "67",
+        "receptionErrors": "2",
+        "blockSolos": "4",
+        "blockAssists": "22",
+        "blockingErrors": "1",
+        "totalBlocks": "26"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46496,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "78",
+        "kills": "50",
+        "attackErrors": "22",
+        "attackAttempts": "136",
+        "hittingPercentage": "0.206",
+        "assists": "46",
+        "setErrors": "1",
+        "setAttempts": "136",
+        "serviceAces": "2",
+        "serviceErrors": "12",
+        "serveAttempts": "79",
+        "digs": "57",
+        "receptionAttempts": "87",
+        "receptionErrors": "6",
+        "blockSolos": "1",
+        "blockAssists": "4",
+        "blockingErrors": "2",
+        "totalBlocks": "5"
+      }
+    }
+  ]
+}

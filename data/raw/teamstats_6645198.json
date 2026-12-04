@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645198,
+  "title": "WVB Boxscore",
+  "description": "Michigan St. vs Dayton",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46689",
+      "seoname": "michigan-st",
+      "name6Char": "MICHST",
+      "nameFull": "Michigan State University",
+      "nameShort": "Michigan St.",
+      "teamName": "Spartans",
+      "color": "#173F35"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46047",
+      "seoname": "dayton",
+      "name6Char": "DAYTON",
+      "nameFull": "University of Dayton",
+      "nameShort": "Dayton",
+      "teamName": "Flyers",
+      "color": "#D50032"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46689,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "94",
+        "kills": "60",
+        "attackErrors": "31",
+        "attackAttempts": "152",
+        "hittingPercentage": "0.191",
+        "assists": "55",
+        "setErrors": "2",
+        "setAttempts": "146",
+        "serviceAces": "3",
+        "serviceErrors": "8",
+        "serveAttempts": "93",
+        "digs": "67",
+        "receptionAttempts": "82",
+        "receptionErrors": "4",
+        "blockSolos": "3",
+        "blockAssists": "16",
+        "blockingErrors": "1",
+        "totalBlocks": "11"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46047,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "90",
+        "kills": "45",
+        "attackErrors": "22",
+        "attackAttempts": "137",
+        "hittingPercentage": "0.168",
+        "assists": "42",
+        "setErrors": "0",
+        "setAttempts": "134",
+        "serviceAces": "4",
+        "serviceErrors": "9",
+        "serveAttempts": "91",
+        "digs": "49",
+        "receptionAttempts": "85",
+        "receptionErrors": "3",
+        "blockSolos": "2",
+        "blockAssists": "16",
+        "blockingErrors": "1",
+        "totalBlocks": "10"
+      }
+    }
+  ]
+}

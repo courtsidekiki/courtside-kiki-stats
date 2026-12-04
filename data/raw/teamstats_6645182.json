@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645182,
+  "title": "WVB Boxscore",
+  "description": "Marquette vs Bowling Green",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46200",
+      "seoname": "marquette",
+      "name6Char": "MARQ",
+      "nameFull": "Marquette University",
+      "nameShort": "Marquette",
+      "teamName": "Golden Eagles",
+      "color": "#1D2953"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46217",
+      "seoname": "bowling-green",
+      "name6Char": "BGSU",
+      "nameFull": "Bowling Green State University",
+      "nameShort": "Bowling Green",
+      "teamName": "Falcons",
+      "color": "#FE5000"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46200,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "75",
+        "kills": "37",
+        "attackErrors": "17",
+        "attackAttempts": "113",
+        "hittingPercentage": "0.177",
+        "assists": "37",
+        "setErrors": "0",
+        "setAttempts": "115",
+        "serviceAces": "5",
+        "serviceErrors": "8",
+        "serveAttempts": "74",
+        "digs": "50",
+        "receptionAttempts": "54",
+        "receptionErrors": "1",
+        "blockSolos": "4",
+        "blockAssists": "20",
+        "blockingErrors": "5",
+        "totalBlocks": "24"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46217,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "62",
+        "kills": "36",
+        "attackErrors": "22",
+        "attackAttempts": "113",
+        "hittingPercentage": "0.124",
+        "assists": "33",
+        "setErrors": "2",
+        "setAttempts": "111",
+        "serviceAces": "1",
+        "serviceErrors": "9",
+        "serveAttempts": "63",
+        "digs": "51",
+        "receptionAttempts": "66",
+        "receptionErrors": "5",
+        "blockSolos": "0",
+        "blockAssists": "16",
+        "blockingErrors": "1",
+        "totalBlocks": "16"
+      }
+    }
+  ]
+}
