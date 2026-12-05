@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645187,
+  "title": "WVB Boxscore",
+  "description": "Purdue vs American",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46616",
+      "seoname": "purdue",
+      "name6Char": "PURDUE",
+      "nameFull": "Purdue University",
+      "nameShort": "Purdue",
+      "teamName": "Boilermakers",
+      "color": "#010101"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46071",
+      "seoname": "american",
+      "name6Char": "AMER",
+      "nameFull": "American University",
+      "nameShort": "American",
+      "teamName": "Eagles",
+      "color": "#A6192E"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46616,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "97",
+        "kills": "61",
+        "attackErrors": "19",
+        "attackAttempts": "158",
+        "hittingPercentage": "0.266",
+        "assists": "60",
+        "setErrors": "2",
+        "setAttempts": "150",
+        "serviceAces": "5",
+        "serviceErrors": "8",
+        "serveAttempts": "96",
+        "digs": "70",
+        "receptionAttempts": "78",
+        "receptionErrors": "1",
+        "blockSolos": "5",
+        "blockAssists": "16",
+        "blockingErrors": "3",
+        "totalBlocks": "21"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46071,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "83",
+        "kills": "51",
+        "attackErrors": "22",
+        "attackAttempts": "153",
+        "hittingPercentage": "0.190",
+        "assists": "47",
+        "setErrors": "3",
+        "setAttempts": "138",
+        "serviceAces": "1",
+        "serviceErrors": "6",
+        "serveAttempts": "84",
+        "digs": "66",
+        "receptionAttempts": "88",
+        "receptionErrors": "5",
+        "blockSolos": "2",
+        "blockAssists": "10",
+        "blockingErrors": "0",
+        "totalBlocks": "12"
+      }
+    }
+  ]
+}

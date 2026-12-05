@@ -1,0 +1,165 @@
+{
+  "contests": [
+    {
+      "__typename": "Contest",
+      "id": "6645186",
+      "sportCode": "WVB",
+      "sportUrl": "volleyball-women",
+      "division": 1,
+      "clock": null,
+      "currentPeriod": "FINAL",
+      "finalMessage": "FINAL",
+      "gameState": "F",
+      "statusCodeDisplay": "final",
+      "network": null,
+      "startTime": "16:30",
+      "startTimeEpoch": 1796419800,
+      "week": null,
+      "seasonYear": 2026,
+      "winner": 45770,
+      "hasStartTime": true,
+      "hasBoxscore": true,
+      "hasPbp": true,
+      "hasScoringSummary": false,
+      "hasPreview": false,
+      "hasRecap": false,
+      "hasTeamStats": true,
+      "linescores": [
+        {
+          "__typename": "Linescore",
+          "period": "1",
+          "home": "25",
+          "visit": "17"
+        },
+        {
+          "__typename": "Linescore",
+          "period": "2",
+          "home": "22",
+          "visit": "25"
+        },
+        {
+          "__typename": "Linescore",
+          "period": "3",
+          "home": "25",
+          "visit": "22"
+        },
+        {
+          "__typename": "Linescore",
+          "period": "4",
+          "home": "23",
+          "visit": "25"
+        },
+        {
+          "__typename": "Linescore",
+          "period": "5",
+          "home": "11",
+          "visit": "15"
+        }
+      ],
+      "teams": [
+        {
+          "__typename": "ContestTeam",
+          "teamId": "45943",
+          "isHome": true,
+          "color": "#1B3E30",
+          "seoname": "baylor",
+          "nameFull": "Baylor University",
+          "nameShort": "Baylor",
+          "name6Char": "BAYLOR",
+          "teamRank": null,
+          "gameRank": null,
+          "score": 2,
+          "seed": 5,
+          "record": "(18-10)",
+          "divisionName": "d1",
+          "division": 1,
+          "isWinner": false
+        },
+        {
+          "__typename": "ContestTeam",
+          "teamId": "45770",
+          "isHome": false,
+          "color": "#6F263D",
+          "seoname": "eastern-ky",
+          "nameFull": "Eastern Kentucky University",
+          "nameShort": "Eastern Ky.",
+          "name6Char": "E KY",
+          "teamRank": null,
+          "gameRank": null,
+          "score": 3,
+          "seed": null,
+          "record": "(28-2)",
+          "divisionName": "d1",
+          "division": 1,
+          "isWinner": true
+        }
+      ],
+      "liveVideos": [
+        {
+          "__typename": "Stream",
+          "enabled": false,
+          "syndicateOnly": false,
+          "streamId": "Web Video",
+          "mediaId": "",
+          "profileId": "",
+          "stateCode": 1,
+          "thumbnail": "",
+          "title": "Eastern Ky. vs Baylor",
+          "url": "",
+          "videoId": "ncaa-6645186",
+          "state": "pre"
+        }
+      ],
+      "championship": {
+        "__typename": "Championship",
+        "championshipId": 6428,
+        "title": "2026 DI Women's Volleyball Championship",
+        "year": 2026,
+        "season": 2026,
+        "sportUrl": "volleyball-women",
+        "sportName": "Women's Volleyball",
+        "divisionName": "d1",
+        "isMML": false,
+        "links": []
+      },
+      "championshipGame": {
+        "__typename": "ChampionshipGame",
+        "bracketId": 119,
+        "broadcasterName": null,
+        "round": {
+          "__typename": "Round",
+          "title": "First Round",
+          "subtitle": "",
+          "label": "",
+          "roundNumber": 1
+        },
+        "region": {
+          "__typename": "RegionSection",
+          "title": "",
+          "subtitle": "",
+          "abbreviation": "",
+          "position": "TL"
+        }
+      },
+      "links": [
+        {
+          "__typename": "Link",
+          "linkKey": "external-live-stats",
+          "value": ""
+        },
+        {
+          "__typename": "Link",
+          "linkKey": "external-live-video",
+          "value": ""
+        }
+      ],
+      "location": {
+        "__typename": "Location",
+        "venue": "Holloway Gymnasium",
+        "city": "West Lafayette",
+        "stateUsps": "IN"
+      },
+      "stats": null
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645211,
+  "title": "WVB Boxscore",
+  "description": "Wisconsin vs Creighton",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46580",
+      "seoname": "wisconsin",
+      "name6Char": "WISC",
+      "nameFull": "University of Wisconsin-Madison",
+      "nameShort": "Wisconsin",
+      "teamName": "Badgers",
+      "color": "#BA0C2F"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46664",
+      "seoname": "creighton",
+      "name6Char": "CREIGH",
+      "nameFull": "Creighton University",
+      "nameShort": "Creighton",
+      "teamName": "Bluejays",
+      "color": "#0032A0"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46580,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "111",
+        "kills": "72",
+        "attackErrors": "31",
+        "attackAttempts": "181",
+        "hittingPercentage": "0.227",
+        "assists": "71",
+        "setErrors": "0",
+        "setAttempts": "182",
+        "serviceAces": "1",
+        "serviceErrors": "8",
+        "serveAttempts": "110",
+        "digs": "79",
+        "receptionAttempts": "95",
+        "receptionErrors": "3",
+        "blockSolos": "0",
+        "blockAssists": "22",
+        "blockingErrors": "2",
+        "totalBlocks": "22"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46664,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "105",
+        "kills": "63",
+        "attackErrors": "26",
+        "attackAttempts": "184",
+        "hittingPercentage": "0.201",
+        "assists": "61",
+        "setErrors": "1",
+        "setAttempts": "182",
+        "serviceAces": "3",
+        "serviceErrors": "11",
+        "serveAttempts": "106",
+        "digs": "60",
+        "receptionAttempts": "102",
+        "receptionErrors": "1",
+        "blockSolos": "2",
+        "blockAssists": "23",
+        "blockingErrors": "1",
+        "totalBlocks": "25"
+      }
+    }
+  ]
+}

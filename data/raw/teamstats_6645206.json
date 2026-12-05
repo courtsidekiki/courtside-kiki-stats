@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645206,
+  "title": "WVB Boxscore",
+  "description": "Tennessee vs North Carolina",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL (4)",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46005",
+      "seoname": "tennessee",
+      "name6Char": "TENN",
+      "nameFull": "University of Tennessee, Knoxville",
+      "nameShort": "Tennessee",
+      "teamName": "Volunteers",
+      "color": "#FF8200"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46471",
+      "seoname": "north-carolina",
+      "name6Char": "UNC",
+      "nameFull": "University of North Carolina, Chapel Hill",
+      "nameShort": "North Carolina",
+      "teamName": "Tar Heels",
+      "color": "#7BAFD4"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46005,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "78.0",
+        "kills": "59",
+        "attackErrors": "22",
+        "attackAttempts": "135",
+        "hittingPercentage": ".274",
+        "assists": "57",
+        "setErrors": "1",
+        "setAttempts": "133",
+        "serviceAces": "8",
+        "serviceErrors": "13",
+        "serveAttempts": "93",
+        "digs": "52",
+        "receptionAttempts": "80",
+        "receptionErrors": "3",
+        "blockSolos": "2",
+        "blockAssists": "18",
+        "blockingErrors": "1",
+        "totalBlocks": "11.0"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46471,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "60.0",
+        "kills": "45",
+        "attackErrors": "22",
+        "attackAttempts": "124",
+        "hittingPercentage": ".185",
+        "assists": "43",
+        "setErrors": "0",
+        "setAttempts": "127",
+        "serviceAces": "3",
+        "serviceErrors": "5",
+        "serveAttempts": "85",
+        "digs": "50",
+        "receptionAttempts": "80",
+        "receptionErrors": "8",
+        "blockSolos": "1",
+        "blockAssists": "22",
+        "blockingErrors": "3",
+        "totalBlocks": "12.0"
+      }
+    }
+  ]
+}

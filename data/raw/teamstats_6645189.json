@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645189,
+  "title": "WVB Boxscore",
+  "description": "Indiana vs Lipscomb",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46314",
+      "seoname": "indiana",
+      "name6Char": "IND",
+      "nameFull": "Indiana University, Bloomington",
+      "nameShort": "Indiana",
+      "teamName": "Hoosiers",
+      "color": "#970310"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46768",
+      "seoname": "lipscomb",
+      "name6Char": "LIPSCO",
+      "nameFull": "Lipscomb University",
+      "nameShort": "Lipscomb",
+      "teamName": "Bisons",
+      "color": "#2E1A47"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46314,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "102",
+        "kills": "61",
+        "attackErrors": "24",
+        "attackAttempts": "166",
+        "hittingPercentage": "0.223",
+        "assists": "60",
+        "setErrors": "1",
+        "setAttempts": "153",
+        "serviceAces": "9",
+        "serviceErrors": "8",
+        "serveAttempts": "101",
+        "digs": "66",
+        "receptionAttempts": "84",
+        "receptionErrors": "0",
+        "blockSolos": "4",
+        "blockAssists": "16",
+        "blockingErrors": "1",
+        "totalBlocks": "20"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46768,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "87",
+        "kills": "54",
+        "attackErrors": "27",
+        "attackAttempts": "164",
+        "hittingPercentage": "0.165",
+        "assists": "51",
+        "setErrors": "1",
+        "setAttempts": "153",
+        "serviceAces": "0",
+        "serviceErrors": "4",
+        "serveAttempts": "88",
+        "digs": "62",
+        "receptionAttempts": "93",
+        "receptionErrors": "9",
+        "blockSolos": "3",
+        "blockAssists": "10",
+        "blockingErrors": "2",
+        "totalBlocks": "13"
+      }
+    }
+  ]
+}

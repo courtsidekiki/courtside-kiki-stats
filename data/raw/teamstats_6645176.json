@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645176,
+  "title": "WVB Boxscore",
+  "description": "SMU vs UIW",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46250",
+      "seoname": "smu",
+      "name6Char": "SMU",
+      "nameFull": "Southern Methodist University",
+      "nameShort": "SMU",
+      "teamName": "Mustangs",
+      "color": "#A80000"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46648",
+      "seoname": "uiw",
+      "name6Char": "INCWRD",
+      "nameFull": "University of the Incarnate Word",
+      "nameShort": "UIW",
+      "teamName": "Cardinals",
+      "color": "#CB333B"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46250,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "78",
+        "kills": "56",
+        "attackErrors": "14",
+        "attackAttempts": "116",
+        "hittingPercentage": "0.362",
+        "assists": "53",
+        "setErrors": "0",
+        "setAttempts": "115",
+        "serviceAces": "2",
+        "serviceErrors": "8",
+        "serveAttempts": "76",
+        "digs": "49",
+        "receptionAttempts": "62",
+        "receptionErrors": "1",
+        "blockSolos": "1",
+        "blockAssists": "10",
+        "blockingErrors": "2",
+        "totalBlocks": "11"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46648,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "63",
+        "kills": "40",
+        "attackErrors": "16",
+        "attackAttempts": "114",
+        "hittingPercentage": "0.211",
+        "assists": "37",
+        "setErrors": "1",
+        "setAttempts": "114",
+        "serviceAces": "1",
+        "serviceErrors": "3",
+        "serveAttempts": "65",
+        "digs": "43",
+        "receptionAttempts": "68",
+        "receptionErrors": "2",
+        "blockSolos": "3",
+        "blockAssists": "9",
+        "blockingErrors": "0",
+        "totalBlocks": "12"
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645197,
+  "title": "WVB Boxscore",
+  "description": "Minnesota vs Georgia",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46204",
+      "seoname": "minnesota",
+      "name6Char": "MINN",
+      "nameFull": "University of Minnesota, Twin Cities",
+      "nameShort": "Minnesota",
+      "teamName": "Golden Gophers",
+      "color": "#861F41"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "45911",
+      "seoname": "georgia",
+      "name6Char": "UGA",
+      "nameFull": "University of Georgia",
+      "nameShort": "Georgia",
+      "teamName": "Bulldogs",
+      "color": "#DA291C"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46204,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "75",
+        "kills": "49",
+        "attackErrors": "17",
+        "attackAttempts": "117",
+        "hittingPercentage": "0.274",
+        "assists": "44",
+        "setErrors": "0",
+        "setAttempts": "113",
+        "serviceAces": "9",
+        "serviceErrors": "6",
+        "serveAttempts": "73",
+        "digs": "49",
+        "receptionAttempts": "60",
+        "receptionErrors": "3",
+        "blockSolos": "0",
+        "blockAssists": "9",
+        "blockingErrors": "2",
+        "totalBlocks": "9"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 45911,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "67",
+        "kills": "41",
+        "attackErrors": "8",
+        "attackAttempts": "103",
+        "hittingPercentage": "0.320",
+        "assists": "40",
+        "setErrors": "0",
+        "setAttempts": "110",
+        "serviceAces": "3",
+        "serviceErrors": "9",
+        "serveAttempts": "69",
+        "digs": "44",
+        "receptionAttempts": "67",
+        "receptionErrors": "9",
+        "blockSolos": "3",
+        "blockAssists": "12",
+        "blockingErrors": "3",
+        "totalBlocks": "15"
+      }
+    }
+  ]
+}

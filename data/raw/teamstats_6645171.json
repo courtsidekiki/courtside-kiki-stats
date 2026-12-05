@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645171,
+  "title": "WVB Boxscore",
+  "description": "TCU vs Towson",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46507",
+      "seoname": "tcu",
+      "name6Char": "TCU",
+      "nameFull": "Texas Christian University",
+      "nameShort": "TCU",
+      "teamName": "Horned Frogs",
+      "color": "#592D82"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46128",
+      "seoname": "towson",
+      "name6Char": "TOWSON",
+      "nameFull": "Towson University",
+      "nameShort": "Towson",
+      "teamName": "Tigers",
+      "color": "#010101"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46507,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "75",
+        "kills": "39",
+        "attackErrors": "11",
+        "attackAttempts": "82",
+        "hittingPercentage": "0.341",
+        "assists": "36",
+        "setErrors": "0",
+        "setAttempts": "75",
+        "serviceAces": "3",
+        "serviceErrors": "8",
+        "serveAttempts": "73",
+        "digs": "36",
+        "receptionAttempts": "40",
+        "receptionErrors": "3",
+        "blockSolos": "1",
+        "blockAssists": "32",
+        "blockingErrors": "2",
+        "totalBlocks": "33"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46128,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "45",
+        "kills": "23",
+        "attackErrors": "26",
+        "attackAttempts": "92",
+        "hittingPercentage": "-0.033",
+        "assists": "22",
+        "setErrors": "0",
+        "setAttempts": "89",
+        "serviceAces": "3",
+        "serviceErrors": "7",
+        "serveAttempts": "47",
+        "digs": "28",
+        "receptionAttempts": "65",
+        "receptionErrors": "3",
+        "blockSolos": "0",
+        "blockAssists": "6",
+        "blockingErrors": "1",
+        "totalBlocks": "6"
+      }
+    }
+  ]
+}

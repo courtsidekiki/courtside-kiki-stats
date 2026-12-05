@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645196,
+  "title": "WVB Boxscore",
+  "description": "Kansas vs Tulsa",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46422",
+      "seoname": "kansas",
+      "name6Char": "KANSAS",
+      "nameFull": "University of Kansas",
+      "nameShort": "Kansas",
+      "teamName": "Jayhawks",
+      "color": "#1967B8"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "45876",
+      "seoname": "tulsa",
+      "name6Char": "TULSA",
+      "nameFull": "The University of Tulsa",
+      "nameShort": "Tulsa",
+      "teamName": "Golden Hurricane",
+      "color": "#002D72"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46422,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "98",
+        "kills": "56",
+        "attackErrors": "20",
+        "attackAttempts": "141",
+        "hittingPercentage": "0.255",
+        "assists": "55",
+        "setErrors": "1",
+        "setAttempts": "142",
+        "serviceAces": "11",
+        "serviceErrors": "9",
+        "serveAttempts": "97",
+        "digs": "55",
+        "receptionAttempts": "73",
+        "receptionErrors": "3",
+        "blockSolos": "1",
+        "blockAssists": "23",
+        "blockingErrors": "1",
+        "totalBlocks": "24"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 45876,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "82",
+        "kills": "49",
+        "attackErrors": "21",
+        "attackAttempts": "140",
+        "hittingPercentage": "0.200",
+        "assists": "49",
+        "setErrors": "0",
+        "setAttempts": "145",
+        "serviceAces": "3",
+        "serviceErrors": "10",
+        "serveAttempts": "83",
+        "digs": "48",
+        "receptionAttempts": "88",
+        "receptionErrors": "11",
+        "blockSolos": "2",
+        "blockAssists": "8",
+        "blockingErrors": "1",
+        "totalBlocks": "10"
+      }
+    }
+  ]
+}

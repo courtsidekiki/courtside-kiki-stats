@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645186,
+  "title": "WVB Boxscore",
+  "description": "Baylor vs Eastern Ky.",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "45943",
+      "seoname": "baylor",
+      "name6Char": "BAYLOR",
+      "nameFull": "Baylor University",
+      "nameShort": "Baylor",
+      "teamName": "Bears",
+      "color": "#1B3E30"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "45770",
+      "seoname": "eastern-ky",
+      "name6Char": "E KY",
+      "nameFull": "Eastern Kentucky University",
+      "nameShort": "Eastern Ky.",
+      "teamName": "Colonels",
+      "color": "#6F263D"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 45943,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "106",
+        "kills": "66",
+        "attackErrors": "23",
+        "attackAttempts": "174",
+        "hittingPercentage": "0.247",
+        "assists": "64",
+        "setErrors": "1",
+        "setAttempts": "173",
+        "serviceAces": "6",
+        "serviceErrors": "8",
+        "serveAttempts": "107",
+        "digs": "67",
+        "receptionAttempts": "96",
+        "receptionErrors": "7",
+        "blockSolos": "2",
+        "blockAssists": "24",
+        "blockingErrors": "3",
+        "totalBlocks": "26"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 45770,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "104",
+        "kills": "65",
+        "attackErrors": "25",
+        "attackAttempts": "166",
+        "hittingPercentage": "0.241",
+        "assists": "61",
+        "setErrors": "2",
+        "setAttempts": "165",
+        "serviceAces": "7",
+        "serviceErrors": "7",
+        "serveAttempts": "103",
+        "digs": "68",
+        "receptionAttempts": "99",
+        "receptionErrors": "6",
+        "blockSolos": "4",
+        "blockAssists": "24",
+        "blockingErrors": "1",
+        "totalBlocks": "28"
+      }
+    }
+  ]
+}
