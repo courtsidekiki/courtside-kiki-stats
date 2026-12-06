@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645204,
+  "title": "WVB Boxscore",
+  "description": "SMU vs Illinois",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46250",
+      "seoname": "smu",
+      "name6Char": "SMU",
+      "nameFull": "Southern Methodist University",
+      "nameShort": "SMU",
+      "teamName": "Mustangs",
+      "color": "#A80000"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46312",
+      "seoname": "illinois",
+      "name6Char": "ILL",
+      "nameFull": "University of Illinois Urbana-Champaign",
+      "nameShort": "Illinois",
+      "teamName": "Fighting Illini",
+      "color": "#F15A22"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46250,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "115",
+        "kills": "64",
+        "attackErrors": "20",
+        "attackAttempts": "150",
+        "hittingPercentage": "0.293",
+        "assists": "61",
+        "setErrors": "2",
+        "setAttempts": "151",
+        "serviceAces": "5",
+        "serviceErrors": "10",
+        "serveAttempts": "115",
+        "digs": "54",
+        "receptionAttempts": "90",
+        "receptionErrors": "5",
+        "blockSolos": "3",
+        "blockAssists": "34",
+        "blockingErrors": "1",
+        "totalBlocks": "37"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46312,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "104",
+        "kills": "67",
+        "attackErrors": "32",
+        "attackAttempts": "167",
+        "hittingPercentage": "0.210",
+        "assists": "64",
+        "setErrors": "0",
+        "setAttempts": "168",
+        "serviceAces": "5",
+        "serviceErrors": "14",
+        "serveAttempts": "104",
+        "digs": "58",
+        "receptionAttempts": "105",
+        "receptionErrors": "5",
+        "blockSolos": "4",
+        "blockAssists": "16",
+        "blockingErrors": "2",
+        "totalBlocks": "20"
+      }
+    }
+  ]
+}

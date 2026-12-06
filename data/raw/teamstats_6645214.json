@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645214,
+  "title": "WVB Boxscore",
+  "description": "Kansas vs Minnesota",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46422",
+      "seoname": "kansas",
+      "name6Char": "KANSAS",
+      "nameFull": "University of Kansas",
+      "nameShort": "Kansas",
+      "teamName": "Jayhawks",
+      "color": "#1967B8"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46204",
+      "seoname": "minnesota",
+      "name6Char": "MINN",
+      "nameFull": "University of Minnesota, Twin Cities",
+      "nameShort": "Minnesota",
+      "teamName": "Golden Gophers",
+      "color": "#861F41"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46422,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "90",
+        "kills": "64",
+        "attackErrors": "14",
+        "attackAttempts": "129",
+        "hittingPercentage": "0.388",
+        "assists": "62",
+        "setErrors": "0",
+        "setAttempts": "127",
+        "serviceAces": "4",
+        "serviceErrors": "13",
+        "serveAttempts": "89",
+        "digs": "43",
+        "receptionAttempts": "72",
+        "receptionErrors": "6",
+        "blockSolos": "1",
+        "blockAssists": "13",
+        "blockingErrors": "1",
+        "totalBlocks": "14"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46204,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "78",
+        "kills": "45",
+        "attackErrors": "15",
+        "attackAttempts": "113",
+        "hittingPercentage": "0.265",
+        "assists": "42",
+        "setErrors": "0",
+        "setAttempts": "111",
+        "serviceAces": "6",
+        "serviceErrors": "7",
+        "serveAttempts": "79",
+        "digs": "39",
+        "receptionAttempts": "76",
+        "receptionErrors": "4",
+        "blockSolos": "0",
+        "blockAssists": "8",
+        "blockingErrors": "1",
+        "totalBlocks": "8"
+      }
+    }
+  ]
+}

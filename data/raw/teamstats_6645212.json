@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645212,
+  "title": "WVB Boxscore",
+  "description": "Florida vs Stanford",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46301",
+      "seoname": "florida",
+      "name6Char": "FLA",
+      "nameFull": "University of Florida",
+      "nameShort": "Florida",
+      "teamName": "Gators",
+      "color": "#003087"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46501",
+      "seoname": "stanford",
+      "name6Char": "STAN",
+      "nameFull": "Stanford University",
+      "nameShort": "Stanford",
+      "teamName": "Cardinal",
+      "color": "#9D2235"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46301,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "108",
+        "kills": "71",
+        "attackErrors": "23",
+        "attackAttempts": "172",
+        "hittingPercentage": "0.279",
+        "assists": "69",
+        "setErrors": "0",
+        "setAttempts": "171",
+        "serviceAces": "9",
+        "serviceErrors": "15",
+        "serveAttempts": "107",
+        "digs": "77",
+        "receptionAttempts": "88",
+        "receptionErrors": "6",
+        "blockSolos": "1",
+        "blockAssists": "12",
+        "blockingErrors": "0",
+        "totalBlocks": "13"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46501,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "99",
+        "kills": "55",
+        "attackErrors": "11",
+        "attackAttempts": "158",
+        "hittingPercentage": "0.278",
+        "assists": "52",
+        "setErrors": "3",
+        "setAttempts": "159",
+        "serviceAces": "6",
+        "serviceErrors": "12",
+        "serveAttempts": "100",
+        "digs": "66",
+        "receptionAttempts": "92",
+        "receptionErrors": "9",
+        "blockSolos": "0",
+        "blockAssists": "24",
+        "blockingErrors": "0",
+        "totalBlocks": "24"
+      }
+    }
+  ]
+}

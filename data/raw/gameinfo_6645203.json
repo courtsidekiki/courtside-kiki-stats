@@ -1,0 +1,153 @@
+{
+  "contests": [
+    {
+      "__typename": "Contest",
+      "id": "6645203",
+      "sportCode": "WVB",
+      "sportUrl": "volleyball-women",
+      "division": 1,
+      "clock": null,
+      "currentPeriod": "FINAL",
+      "finalMessage": "FINAL",
+      "gameState": "F",
+      "statusCodeDisplay": "final",
+      "network": null,
+      "startTime": "18:00",
+      "startTimeEpoch": 1796511600,
+      "week": null,
+      "seasonYear": 2026,
+      "winner": 46614,
+      "hasStartTime": true,
+      "hasBoxscore": true,
+      "hasPbp": true,
+      "hasScoringSummary": false,
+      "hasPreview": false,
+      "hasRecap": false,
+      "hasTeamStats": true,
+      "linescores": [
+        {
+          "__typename": "Linescore",
+          "period": "1",
+          "home": "13",
+          "visit": "25"
+        },
+        {
+          "__typename": "Linescore",
+          "period": "2",
+          "home": "19",
+          "visit": "25"
+        },
+        {
+          "__typename": "Linescore",
+          "period": "3",
+          "home": "23",
+          "visit": "25"
+        }
+      ],
+      "teams": [
+        {
+          "__typename": "ContestTeam",
+          "teamId": "45819",
+          "isHome": true,
+          "color": "#111C2C",
+          "seoname": "yale",
+          "nameFull": "Yale University",
+          "nameShort": "Yale",
+          "name6Char": "YALE",
+          "teamRank": null,
+          "gameRank": null,
+          "score": 0,
+          "seed": null,
+          "record": "(20-5)",
+          "divisionName": "d1",
+          "division": 1,
+          "isWinner": false
+        },
+        {
+          "__typename": "ContestTeam",
+          "teamId": "46614",
+          "isHome": false,
+          "color": "#041E42",
+          "seoname": "penn-st",
+          "nameFull": "Pennsylvania State University",
+          "nameShort": "Penn St.",
+          "name6Char": "PENNST",
+          "teamRank": null,
+          "gameRank": null,
+          "score": 3,
+          "seed": 2,
+          "record": "(24-6)",
+          "divisionName": "d1",
+          "division": 1,
+          "isWinner": true
+        }
+      ],
+      "liveVideos": [
+        {
+          "__typename": "Stream",
+          "enabled": false,
+          "syndicateOnly": false,
+          "streamId": "Web Video",
+          "mediaId": "",
+          "profileId": "",
+          "stateCode": 1,
+          "thumbnail": "",
+          "title": "Penn St. vs Yale",
+          "url": "",
+          "videoId": "ncaa-6645203",
+          "state": "pre"
+        }
+      ],
+      "championship": {
+        "__typename": "Championship",
+        "championshipId": 6428,
+        "title": "2026 DI Women's Volleyball Championship",
+        "year": 2026,
+        "season": 2026,
+        "sportUrl": "volleyball-women",
+        "sportName": "Women's Volleyball",
+        "divisionName": "d1",
+        "isMML": false,
+        "links": []
+      },
+      "championshipGame": {
+        "__typename": "ChampionshipGame",
+        "bracketId": 204,
+        "broadcasterName": null,
+        "round": {
+          "__typename": "Round",
+          "title": "Second Round",
+          "subtitle": "",
+          "label": "",
+          "roundNumber": 2
+        },
+        "region": {
+          "__typename": "RegionSection",
+          "title": "",
+          "subtitle": "",
+          "abbreviation": "",
+          "position": "TR"
+        }
+      },
+      "links": [
+        {
+          "__typename": "Link",
+          "linkKey": "external-live-stats",
+          "value": ""
+        },
+        {
+          "__typename": "Link",
+          "linkKey": "external-live-video",
+          "value": ""
+        }
+      ],
+      "location": {
+        "__typename": "Location",
+        "venue": "Rec Hall",
+        "city": "University Park",
+        "stateUsps": "PA"
+      },
+      "stats": null
+    }
+  ]
+}

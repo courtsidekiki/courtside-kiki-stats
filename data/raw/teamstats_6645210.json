@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645210,
+  "title": "WVB Boxscore",
+  "description": "Vanderbilt vs Indiana",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "1389023",
+      "seoname": "vanderbilt",
+      "name6Char": "VANDY",
+      "nameFull": "Vanderbilt University",
+      "nameShort": "Vanderbilt",
+      "teamName": "Commodores",
+      "color": "#010101"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46314",
+      "seoname": "indiana",
+      "name6Char": "IND",
+      "nameFull": "Indiana University, Bloomington",
+      "nameShort": "Indiana",
+      "teamName": "Hoosiers",
+      "color": "#970310"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 1389023,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "82",
+        "kills": "52",
+        "attackErrors": "25",
+        "attackAttempts": "148",
+        "hittingPercentage": "0.182",
+        "assists": "51",
+        "setErrors": "0",
+        "setAttempts": "143",
+        "serviceAces": "6",
+        "serviceErrors": "8",
+        "serveAttempts": "83",
+        "digs": "60",
+        "receptionAttempts": "87",
+        "receptionErrors": "3",
+        "blockSolos": "0",
+        "blockAssists": "8",
+        "blockingErrors": "1",
+        "totalBlocks": "8"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46314,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "97",
+        "kills": "61",
+        "attackErrors": "15",
+        "attackAttempts": "153",
+        "hittingPercentage": "0.301",
+        "assists": "58",
+        "setErrors": "0",
+        "setAttempts": "144",
+        "serviceAces": "3",
+        "serviceErrors": "9",
+        "serveAttempts": "96",
+        "digs": "60",
+        "receptionAttempts": "75",
+        "receptionErrors": "6",
+        "blockSolos": "2",
+        "blockAssists": "20",
+        "blockingErrors": "1",
+        "totalBlocks": "22"
+      }
+    }
+  ]
+}
