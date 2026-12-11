@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645222,
+  "title": "WVB Boxscore",
+  "description": "Florida vs BYU",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "3RD SET",
+  "status": "I",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46301",
+      "seoname": "florida",
+      "name6Char": "FLA",
+      "nameFull": "University of Florida",
+      "nameShort": "Florida",
+      "teamName": "Gators",
+      "color": "#003087"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46575",
+      "seoname": "byu",
+      "name6Char": "BYU",
+      "nameFull": "Brigham Young University",
+      "nameShort": "BYU",
+      "teamName": "Cougars",
+      "color": "#0047BA"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46301,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "74",
+        "kills": "40",
+        "attackErrors": "8",
+        "attackAttempts": "94",
+        "hittingPercentage": "0.340",
+        "assists": "37",
+        "setErrors": "1",
+        "setAttempts": "102",
+        "serviceAces": "4",
+        "serviceErrors": "3",
+        "serveAttempts": "74",
+        "digs": "51",
+        "receptionAttempts": "48",
+        "receptionErrors": "1",
+        "blockSolos": "0",
+        "blockAssists": "18",
+        "blockingErrors": "2",
+        "totalBlocks": "18"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46575,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "55",
+        "kills": "42",
+        "attackErrors": "22",
+        "attackAttempts": "124",
+        "hittingPercentage": "0.161",
+        "assists": "38",
+        "setErrors": "0",
+        "setAttempts": "122",
+        "serviceAces": "1",
+        "serviceErrors": "8",
+        "serveAttempts": "56",
+        "digs": "39",
+        "receptionAttempts": "71",
+        "receptionErrors": "4",
+        "blockSolos": "0",
+        "blockAssists": "7",
+        "blockingErrors": "0",
+        "totalBlocks": "7"
+      }
+    }
+  ]
+}

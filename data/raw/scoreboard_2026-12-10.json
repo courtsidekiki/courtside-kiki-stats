@@ -1,13 +1,13 @@
 {
-  "inputMD5Sum": "70893082d76df0f8dd0a5dd143f5ebdd",
+  "inputMD5Sum": "d8b010db953b584ea94c9cce2f7317fb",
   "instanceId": "d41d8cd98f00b204e9800998ecf8427e",
-  "updated_at": "2026-12-10 01:09:50",
+  "updated_at": "2026-12-11 03:56:40",
   "games": [
     {
       "game": {
         "gameID": "6645218",
         "away": {
-          "score": "",
+          "score": "2",
           "names": {
             "char6": "AZ ST",
             "short": "Arizona St.",
@@ -25,19 +25,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Arizona St. SMU",
         "url": "/game/6645218",
         "network": "",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "SMU",
             "short": "SMU",
             "seo": "smu",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "2",
           "description": "",
           "rank": "",
@@ -51,9 +51,9 @@
         "liveVideoEnabled": true,
         "startTime": "1:00 PM ET",
         "startTimeEpoch": "1796925600",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "12/10/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": 303,
         "bracketRound": 3,
@@ -71,7 +71,7 @@
       "game": {
         "gameID": "6645219",
         "away": {
-          "score": "",
+          "score": "2",
           "names": {
             "char6": "TENN",
             "short": "Tennessee",
@@ -89,19 +89,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Tennessee Louisville",
         "url": "/game/6645219",
         "network": "",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "LOUIS",
             "short": "Louisville",
             "seo": "louisville",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "1",
           "description": "",
           "rank": "",
@@ -115,9 +115,9 @@
         "liveVideoEnabled": true,
         "startTime": "3:30 PM ET",
         "startTimeEpoch": "1796934600",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "12/10/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": 304,
         "bracketRound": 3,
@@ -135,7 +135,7 @@
       "game": {
         "gameID": "6645223",
         "away": {
-          "score": "",
+          "score": "0",
           "names": {
             "char6": "KANSAS",
             "short": "Kansas",
@@ -153,19 +153,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Kansas Pittsburgh",
         "url": "/game/6645223",
         "network": "ESPN2",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "PITT",
             "short": "Pittsburgh",
             "seo": "pittsburgh",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "1",
           "description": "",
           "rank": "",
@@ -179,9 +179,9 @@
         "liveVideoEnabled": true,
         "startTime": "7:00 PM ET",
         "startTimeEpoch": "1796947200",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "12/10/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": 308,
         "bracketRound": 3,
@@ -199,7 +199,7 @@
       "game": {
         "gameID": "6645222",
         "away": {
-          "score": "",
+          "score": "0",
           "names": {
             "char6": "BYU",
             "short": "BYU",
@@ -217,12 +217,12 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "3RD SET",
         "title": "BYU Florida",
         "url": "/game/6645222",
         "network": "ESPN2",
         "home": {
-          "score": "",
+          "score": "2",
           "names": {
             "char6": "FLA",
             "short": "Florida",
@@ -243,9 +243,9 @@
         "liveVideoEnabled": true,
         "startTime": "9:30 PM ET",
         "startTimeEpoch": "1796956200",
-        "gameState": "pre",
+        "gameState": "live",
         "startDate": "12/10/2026",
-        "currentPeriod": "",
+        "currentPeriod": "3RD SET",
         "contestClock": "0:00",
         "bracketId": 307,
         "bracketRound": 3,

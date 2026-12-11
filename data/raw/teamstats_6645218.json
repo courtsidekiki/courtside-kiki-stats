@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645218,
+  "title": "WVB Boxscore",
+  "description": "SMU vs Arizona St.",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46250",
+      "seoname": "smu",
+      "name6Char": "SMU",
+      "nameFull": "Southern Methodist University",
+      "nameShort": "SMU",
+      "teamName": "Mustangs",
+      "color": "#A80000"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "45941",
+      "seoname": "arizona-st",
+      "name6Char": "AZ ST",
+      "nameFull": "Arizona State University",
+      "nameShort": "Arizona St.",
+      "teamName": "Sun Devils",
+      "color": "#8A0C3C"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46250,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "107",
+        "kills": "65",
+        "attackErrors": "19",
+        "attackAttempts": "143",
+        "hittingPercentage": "0.322",
+        "assists": "61",
+        "setErrors": "0",
+        "setAttempts": "142",
+        "serviceAces": "8",
+        "serviceErrors": "11",
+        "serveAttempts": "107",
+        "digs": "57",
+        "receptionAttempts": "85",
+        "receptionErrors": "3",
+        "blockSolos": "0",
+        "blockAssists": "14",
+        "blockingErrors": "2",
+        "totalBlocks": "14"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 45941,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "95",
+        "kills": "62",
+        "attackErrors": "24",
+        "attackAttempts": "155",
+        "hittingPercentage": "0.245",
+        "assists": "61",
+        "setErrors": "0",
+        "setAttempts": "154",
+        "serviceAces": "3",
+        "serviceErrors": "10",
+        "serveAttempts": "95",
+        "digs": "48",
+        "receptionAttempts": "96",
+        "receptionErrors": "8",
+        "blockSolos": "0",
+        "blockAssists": "16",
+        "blockingErrors": "4",
+        "totalBlocks": "16"
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645219,
+  "title": "WVB Boxscore",
+  "description": "Louisville vs Tennessee",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46061",
+      "seoname": "louisville",
+      "name6Char": "LOUIS",
+      "nameFull": "University of Louisville",
+      "nameShort": "Louisville",
+      "teamName": "Cardinals",
+      "color": "#EE2722"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46005",
+      "seoname": "tennessee",
+      "name6Char": "TENN",
+      "nameFull": "University of Tennessee, Knoxville",
+      "nameShort": "Tennessee",
+      "teamName": "Volunteers",
+      "color": "#FF8200"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46061,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "108",
+        "kills": "60",
+        "attackErrors": "20",
+        "attackAttempts": "165",
+        "hittingPercentage": "0.242",
+        "assists": "55",
+        "setErrors": "0",
+        "setAttempts": "158",
+        "serviceAces": "5",
+        "serviceErrors": "8",
+        "serveAttempts": "108",
+        "digs": "75",
+        "receptionAttempts": "88",
+        "receptionErrors": "3",
+        "blockSolos": "2",
+        "blockAssists": "26",
+        "blockingErrors": "2",
+        "totalBlocks": "28"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46005,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "97",
+        "kills": "66",
+        "attackErrors": "34",
+        "attackAttempts": "189",
+        "hittingPercentage": "0.169",
+        "assists": "62",
+        "setErrors": "0",
+        "setAttempts": "183",
+        "serviceAces": "3",
+        "serviceErrors": "9",
+        "serveAttempts": "97",
+        "digs": "71",
+        "receptionAttempts": "100",
+        "receptionErrors": "5",
+        "blockSolos": "2",
+        "blockAssists": "20",
+        "blockingErrors": "1",
+        "totalBlocks": "22"
+      }
+    }
+  ]
+}
