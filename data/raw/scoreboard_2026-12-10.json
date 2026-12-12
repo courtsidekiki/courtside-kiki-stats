@@ -1,7 +1,7 @@
 {
-  "inputMD5Sum": "d8b010db953b584ea94c9cce2f7317fb",
+  "inputMD5Sum": "8e732ee15c15fa15cef48c86ed57e133",
   "instanceId": "d41d8cd98f00b204e9800998ecf8427e",
-  "updated_at": "2026-12-11 03:56:40",
+  "updated_at": "2026-12-12 03:47:06",
   "games": [
     {
       "game": {
@@ -217,19 +217,19 @@
             }
           ]
         },
-        "finalMessage": "3RD SET",
+        "finalMessage": "FINAL",
         "title": "BYU Florida",
         "url": "/game/6645222",
         "network": "ESPN2",
         "home": {
-          "score": "2",
+          "score": "3",
           "names": {
             "char6": "FLA",
             "short": "Florida",
             "seo": "florida",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "2",
           "description": "",
           "rank": "",
@@ -243,9 +243,9 @@
         "liveVideoEnabled": true,
         "startTime": "9:30 PM ET",
         "startTimeEpoch": "1796956200",
-        "gameState": "live",
+        "gameState": "final",
         "startDate": "12/10/2026",
-        "currentPeriod": "3RD SET",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": 307,
         "bracketRound": 3,

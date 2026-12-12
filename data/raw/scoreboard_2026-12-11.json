@@ -1,13 +1,13 @@
 {
-  "inputMD5Sum": "c3b1d16428698e5bdf51f55c76958ff2",
+  "inputMD5Sum": "7fc4957428db79308236924c69a107ab",
   "instanceId": "d41d8cd98f00b204e9800998ecf8427e",
-  "updated_at": "2026-12-11 03:57:14",
+  "updated_at": "2026-12-12 03:48:07",
   "games": [
     {
       "game": {
         "gameID": "6645221",
         "away": {
-          "score": "",
+          "score": "0",
           "names": {
             "char6": "IND",
             "short": "Indiana",
@@ -25,19 +25,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Indiana Wisconsin",
         "url": "/game/6645221",
         "network": "ESPN",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "WISC",
             "short": "Wisconsin",
             "seo": "wisconsin",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "2",
           "description": "",
           "rank": "",
@@ -51,9 +51,9 @@
         "liveVideoEnabled": true,
         "startTime": "12:00 PM ET",
         "startTimeEpoch": "1797008400",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "12/11/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": 306,
         "bracketRound": 3,
@@ -71,7 +71,7 @@
       "game": {
         "gameID": "6645220",
         "away": {
-          "score": "",
+          "score": "0",
           "names": {
             "char6": "PURDUE",
             "short": "Purdue",
@@ -89,19 +89,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Purdue Kentucky",
         "url": "/game/6645220",
         "network": "ESPN",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "UK",
             "short": "Kentucky",
             "seo": "kentucky",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "1",
           "description": "",
           "rank": "",
@@ -113,11 +113,11 @@
           ]
         },
         "liveVideoEnabled": true,
-        "startTime": "2:30 PM ET",
-        "startTimeEpoch": "1797017400",
-        "gameState": "pre",
+        "startTime": "2:20 PM ET",
+        "startTimeEpoch": "1797016800",
+        "gameState": "final",
         "startDate": "12/11/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": 305,
         "bracketRound": 3,
@@ -135,7 +135,7 @@
       "game": {
         "gameID": "6645217",
         "away": {
-          "score": "",
+          "score": "1",
           "names": {
             "char6": "OREGN",
             "short": "Oregon",
@@ -153,19 +153,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Oregon Penn St.",
         "url": "/game/6645217",
         "network": "ESPN2",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "PENNST",
             "short": "Penn St.",
             "seo": "penn-st",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "2",
           "description": "",
           "rank": "",
@@ -179,9 +179,9 @@
         "liveVideoEnabled": true,
         "startTime": "6:30 PM ET",
         "startTimeEpoch": "1797031800",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "12/11/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": 302,
         "bracketRound": 3,
@@ -199,7 +199,7 @@
       "game": {
         "gameID": "6645216",
         "away": {
-          "score": "",
+          "score": "1",
           "names": {
             "char6": "TEXAS",
             "short": "Texas",
@@ -217,12 +217,12 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "3RD SET",
         "title": "Texas Nebraska",
         "url": "/game/6645216",
         "network": "ESPN2",
         "home": {
-          "score": "",
+          "score": "1",
           "names": {
             "char6": "NEB",
             "short": "Nebraska",
@@ -243,9 +243,9 @@
         "liveVideoEnabled": true,
         "startTime": "9:00 PM ET",
         "startTimeEpoch": "1797040800",
-        "gameState": "pre",
+        "gameState": "live",
         "startDate": "12/11/2026",
-        "currentPeriod": "",
+        "currentPeriod": "3RD SET",
         "contestClock": "0:00",
         "bracketId": 301,
         "bracketRound": 3,

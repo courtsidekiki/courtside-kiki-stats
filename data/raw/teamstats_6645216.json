@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645216,
+  "title": "WVB Boxscore",
+  "description": "Nebraska vs Texas",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "3RD SET",
+  "status": "I",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46474",
+      "seoname": "nebraska",
+      "name6Char": "NEB",
+      "nameFull": "University of Nebraska-Lincoln",
+      "nameShort": "Nebraska",
+      "teamName": "Huskers",
+      "color": "#C8102E"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46755",
+      "seoname": "texas",
+      "name6Char": "TEXAS",
+      "nameFull": "University of Texas at Austin",
+      "nameShort": "Texas",
+      "teamName": "Longhorns",
+      "color": "#CB6015"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46474,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "66",
+        "kills": "42",
+        "attackErrors": "16",
+        "attackAttempts": "109",
+        "hittingPercentage": "0.239",
+        "assists": "41",
+        "setErrors": "2",
+        "setAttempts": "109",
+        "serviceAces": "4",
+        "serviceErrors": "3",
+        "serveAttempts": "67",
+        "digs": "41",
+        "receptionAttempts": "60",
+        "receptionErrors": "2",
+        "blockSolos": "1",
+        "blockAssists": "12",
+        "blockingErrors": "2",
+        "totalBlocks": "13"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46755,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "64",
+        "kills": "41",
+        "attackErrors": "17",
+        "attackAttempts": "108",
+        "hittingPercentage": "0.222",
+        "assists": "40",
+        "setErrors": "0",
+        "setAttempts": "109",
+        "serviceAces": "2",
+        "serviceErrors": "3",
+        "serveAttempts": "63",
+        "digs": "44",
+        "receptionAttempts": "64",
+        "receptionErrors": "4",
+        "blockSolos": "0",
+        "blockAssists": "15",
+        "blockingErrors": "2",
+        "totalBlocks": "15"
+      }
+    }
+  ]
+}

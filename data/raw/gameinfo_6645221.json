@@ -1,0 +1,148 @@
+{
+  "contests": [
+    {
+      "__typename": "Contest",
+      "id": "6645221",
+      "sportCode": "WVB",
+      "sportUrl": "volleyball-women",
+      "division": 1,
+      "clock": null,
+      "currentPeriod": "FINAL",
+      "finalMessage": "FINAL",
+      "gameState": "F",
+      "statusCodeDisplay": "final",
+      "network": "ESPN",
+      "startTime": "12:00",
+      "startTimeEpoch": 1797008400,
+      "week": null,
+      "seasonYear": 2026,
+      "winner": 46580,
+      "hasStartTime": true,
+      "hasBoxscore": true,
+      "hasPbp": true,
+      "hasScoringSummary": false,
+      "hasPreview": false,
+      "hasRecap": false,
+      "hasTeamStats": true,
+      "linescores": [
+        {
+          "__typename": "Linescore",
+          "period": "1",
+          "home": "25",
+          "visit": "15"
+        },
+        {
+          "__typename": "Linescore",
+          "period": "2",
+          "home": "25",
+          "visit": "12"
+        },
+        {
+          "__typename": "Linescore",
+          "period": "3",
+          "home": "28",
+          "visit": "26"
+        }
+      ],
+      "teams": [
+        {
+          "__typename": "ContestTeam",
+          "teamId": "46580",
+          "isHome": true,
+          "color": "#BA0C2F",
+          "seoname": "wisconsin",
+          "nameFull": "University of Wisconsin-Madison",
+          "nameShort": "Wisconsin",
+          "name6Char": "WISC",
+          "teamRank": null,
+          "gameRank": null,
+          "score": 3,
+          "seed": 2,
+          "record": "(24-8)",
+          "divisionName": "d1",
+          "division": 1,
+          "isWinner": true
+        },
+        {
+          "__typename": "ContestTeam",
+          "teamId": "46314",
+          "isHome": false,
+          "color": "#970310",
+          "seoname": "indiana",
+          "nameFull": "Indiana University, Bloomington",
+          "nameShort": "Indiana",
+          "name6Char": "IND",
+          "teamRank": null,
+          "gameRank": null,
+          "score": 0,
+          "seed": 6,
+          "record": "(19-11)",
+          "divisionName": "d1",
+          "division": 1,
+          "isWinner": false
+        }
+      ],
+      "liveVideos": [
+        {
+          "__typename": "Stream",
+          "enabled": false,
+          "syndicateOnly": false,
+          "streamId": "Web Video",
+          "mediaId": "",
+          "profileId": "",
+          "stateCode": 1,
+          "thumbnail": "",
+          "title": "Indiana vs Wisconsin",
+          "url": "",
+          "videoId": "ncaa-6645221",
+          "state": "pre"
+        }
+      ],
+      "championship": {
+        "__typename": "Championship",
+        "championshipId": 6428,
+        "title": "2026 DI Women's Volleyball Championship",
+        "year": 2026,
+        "season": 2026,
+        "sportUrl": "volleyball-women",
+        "sportName": "Women's Volleyball",
+        "divisionName": "d1",
+        "isMML": false,
+        "links": []
+      },
+      "championshipGame": {
+        "__typename": "ChampionshipGame",
+        "bracketId": 306,
+        "broadcasterName": "ESPN",
+        "round": {
+          "__typename": "Round",
+          "title": "Third Round",
+          "subtitle": "",
+          "label": "",
+          "roundNumber": 3
+        },
+        "region": {
+          "__typename": "RegionSection",
+          "title": "",
+          "subtitle": "",
+          "abbreviation": "",
+          "position": "BL"
+        }
+      },
+      "links": [
+        {
+          "__typename": "Link",
+          "linkKey": "external-live-stats",
+          "value": ""
+        },
+        {
+          "__typename": "Link",
+          "linkKey": "external-live-video",
+          "value": ""
+        }
+      ],
+      "location": null,
+      "stats": null
+    }
+  ]
+}
