@@ -1,13 +1,13 @@
 {
-  "inputMD5Sum": "b2115b257b418656c293b97e45cefc08",
+  "inputMD5Sum": "5e0bce30c9851e4a3967f4f274a649fc",
   "instanceId": "d41d8cd98f00b204e9800998ecf8427e",
-  "updated_at": "2026-12-12 03:47:58",
+  "updated_at": "2026-12-13 02:24:39",
   "games": [
     {
       "game": {
         "gameID": "6645227",
         "away": {
-          "score": "",
+          "score": "0",
           "names": {
             "char6": "FLA",
             "short": "Florida",
@@ -25,19 +25,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Florida Pittsburgh",
         "url": "/game/6645227",
         "network": "ESPN2",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "PITT",
             "short": "Pittsburgh",
             "seo": "pittsburgh",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "1",
           "description": "",
           "rank": "",
@@ -51,9 +51,9 @@
         "liveVideoEnabled": true,
         "startTime": "6:30 PM ET",
         "startTimeEpoch": "1797118200",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "12/12/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": 404,
         "bracketRound": 4,
@@ -71,7 +71,7 @@
       "game": {
         "gameID": "6645225",
         "away": {
-          "score": "",
+          "score": "0",
           "names": {
             "char6": "SMU",
             "short": "SMU",
@@ -89,12 +89,12 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "1ST SET",
         "title": "SMU Louisville",
         "url": "/game/6645225",
         "network": "ESPN2",
         "home": {
-          "score": "",
+          "score": "0",
           "names": {
             "char6": "LOUIS",
             "short": "Louisville",
@@ -115,9 +115,9 @@
         "liveVideoEnabled": true,
         "startTime": "9:00 PM ET",
         "startTimeEpoch": "1797127200",
-        "gameState": "pre",
+        "gameState": "live",
         "startDate": "12/12/2026",
-        "currentPeriod": "",
+        "currentPeriod": "1ST SET",
         "contestClock": "0:00",
         "bracketId": 402,
         "bracketRound": 4,
