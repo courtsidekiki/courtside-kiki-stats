@@ -1,7 +1,7 @@
 {
-  "inputMD5Sum": "5e0bce30c9851e4a3967f4f274a649fc",
+  "inputMD5Sum": "c9c23bbd38848cc8e5033d549ef6aa1b",
   "instanceId": "d41d8cd98f00b204e9800998ecf8427e",
-  "updated_at": "2026-12-13 02:24:39",
+  "updated_at": "2026-12-14 02:12:35",
   "games": [
     {
       "game": {
@@ -71,7 +71,7 @@
       "game": {
         "gameID": "6645225",
         "away": {
-          "score": "0",
+          "score": "2",
           "names": {
             "char6": "SMU",
             "short": "SMU",
@@ -89,19 +89,19 @@
             }
           ]
         },
-        "finalMessage": "1ST SET",
+        "finalMessage": "FINAL",
         "title": "SMU Louisville",
         "url": "/game/6645225",
         "network": "ESPN2",
         "home": {
-          "score": "0",
+          "score": "3",
           "names": {
             "char6": "LOUIS",
             "short": "Louisville",
             "seo": "louisville",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "1",
           "description": "",
           "rank": "",
@@ -115,9 +115,9 @@
         "liveVideoEnabled": true,
         "startTime": "9:00 PM ET",
         "startTimeEpoch": "1797127200",
-        "gameState": "live",
+        "gameState": "final",
         "startDate": "12/12/2026",
-        "currentPeriod": "1ST SET",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": 402,
         "bracketRound": 4,

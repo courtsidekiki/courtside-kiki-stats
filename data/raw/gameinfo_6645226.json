@@ -1,0 +1,154 @@
+{
+  "contests": [
+    {
+      "__typename": "Contest",
+      "id": "6645226",
+      "sportCode": "WVB",
+      "sportUrl": "volleyball-women",
+      "division": 1,
+      "clock": null,
+      "currentPeriod": "FINAL",
+      "finalMessage": "FINAL",
+      "gameState": "F",
+      "statusCodeDisplay": "final",
+      "network": "ABC",
+      "startTime": "13:00",
+      "startTimeEpoch": 1797184800,
+      "week": null,
+      "seasonYear": 2026,
+      "winner": 46580,
+      "hasStartTime": true,
+      "hasBoxscore": true,
+      "hasPbp": true,
+      "hasScoringSummary": false,
+      "hasPreview": false,
+      "hasRecap": false,
+      "hasTeamStats": true,
+      "linescores": [
+        {
+          "__typename": "Linescore",
+          "period": "1",
+          "home": "25",
+          "visit": "27"
+        },
+        {
+          "__typename": "Linescore",
+          "period": "2",
+          "home": "25",
+          "visit": "23"
+        },
+        {
+          "__typename": "Linescore",
+          "period": "3",
+          "home": "19",
+          "visit": "25"
+        },
+        {
+          "__typename": "Linescore",
+          "period": "4",
+          "home": "17",
+          "visit": "25"
+        }
+      ],
+      "teams": [
+        {
+          "__typename": "ContestTeam",
+          "teamId": "45920",
+          "isHome": true,
+          "color": "#3258AF",
+          "seoname": "kentucky",
+          "nameFull": "University of Kentucky",
+          "nameShort": "Kentucky",
+          "name6Char": "UK",
+          "teamRank": null,
+          "gameRank": null,
+          "score": 1,
+          "seed": 1,
+          "record": "(26-5)",
+          "divisionName": "d1",
+          "division": 1,
+          "isWinner": false
+        },
+        {
+          "__typename": "ContestTeam",
+          "teamId": "46580",
+          "isHome": false,
+          "color": "#BA0C2F",
+          "seoname": "wisconsin",
+          "nameFull": "University of Wisconsin-Madison",
+          "nameShort": "Wisconsin",
+          "name6Char": "WISC",
+          "teamRank": null,
+          "gameRank": null,
+          "score": 3,
+          "seed": 2,
+          "record": "(25-8)",
+          "divisionName": "d1",
+          "division": 1,
+          "isWinner": true
+        }
+      ],
+      "liveVideos": [
+        {
+          "__typename": "Stream",
+          "enabled": false,
+          "syndicateOnly": false,
+          "streamId": "Web Video",
+          "mediaId": "",
+          "profileId": "",
+          "stateCode": 1,
+          "thumbnail": "",
+          "title": "Wisconsin vs Kentucky",
+          "url": "",
+          "videoId": "ncaa-6645226",
+          "state": "pre"
+        }
+      ],
+      "championship": {
+        "__typename": "Championship",
+        "championshipId": 6428,
+        "title": "2026 DI Women's Volleyball Championship",
+        "year": 2026,
+        "season": 2026,
+        "sportUrl": "volleyball-women",
+        "sportName": "Women's Volleyball",
+        "divisionName": "d1",
+        "isMML": false,
+        "links": []
+      },
+      "championshipGame": {
+        "__typename": "ChampionshipGame",
+        "bracketId": 403,
+        "broadcasterName": "ABC",
+        "round": {
+          "__typename": "Round",
+          "title": "Quarterfinals",
+          "subtitle": "",
+          "label": "",
+          "roundNumber": 4
+        },
+        "region": {
+          "__typename": "RegionSection",
+          "title": "",
+          "subtitle": "",
+          "abbreviation": "",
+          "position": "BR"
+        }
+      },
+      "links": [
+        {
+          "__typename": "Link",
+          "linkKey": "external-live-stats",
+          "value": ""
+        },
+        {
+          "__typename": "Link",
+          "linkKey": "external-live-video",
+          "value": ""
+        }
+      ],
+      "location": null,
+      "stats": null
+    }
+  ]
+}

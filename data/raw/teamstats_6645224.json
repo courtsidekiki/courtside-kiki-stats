@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645224,
+  "title": "WVB Boxscore",
+  "description": "Nebraska vs Penn St.",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46474",
+      "seoname": "nebraska",
+      "name6Char": "NEB",
+      "nameFull": "University of Nebraska-Lincoln",
+      "nameShort": "Nebraska",
+      "teamName": "Huskers",
+      "color": "#C8102E"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "46614",
+      "seoname": "penn-st",
+      "name6Char": "PENNST",
+      "nameFull": "Pennsylvania State University",
+      "nameShort": "Penn St.",
+      "teamName": "Nittany Lions",
+      "color": "#041E42"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46474,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "108",
+        "kills": "60",
+        "attackErrors": "22",
+        "attackAttempts": "142",
+        "hittingPercentage": "0.268",
+        "assists": "57",
+        "setErrors": "1",
+        "setAttempts": "135",
+        "serviceAces": "5",
+        "serviceErrors": "5",
+        "serveAttempts": "108",
+        "digs": "49",
+        "receptionAttempts": "76",
+        "receptionErrors": "8",
+        "blockSolos": "0",
+        "blockAssists": "21",
+        "blockingErrors": "4",
+        "totalBlocks": "21"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46614,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "95",
+        "kills": "59",
+        "attackErrors": "24",
+        "attackAttempts": "145",
+        "hittingPercentage": "0.241",
+        "assists": "58",
+        "setErrors": "0",
+        "setAttempts": "144",
+        "serviceAces": "8",
+        "serviceErrors": "19",
+        "serveAttempts": "95",
+        "digs": "49",
+        "receptionAttempts": "103",
+        "receptionErrors": "5",
+        "blockSolos": "2",
+        "blockAssists": "17",
+        "blockingErrors": "5",
+        "totalBlocks": "19"
+      }
+    }
+  ]
+}
