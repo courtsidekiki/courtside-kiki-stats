@@ -1,13 +1,13 @@
 {
-  "inputMD5Sum": "82621e973c7142bcb1f0793da6d89981",
+  "inputMD5Sum": "7496b95e4d7e614d94574b578a82c1fc",
   "instanceId": "d41d8cd98f00b204e9800998ecf8427e",
-  "updated_at": "2026-12-17 16:58:28",
+  "updated_at": "2026-12-18 16:30:31",
   "games": [
     {
       "game": {
         "gameID": "6645228",
         "away": {
-          "score": "",
+          "score": "0",
           "names": {
             "char6": "PENNST",
             "short": "Penn St.",
@@ -25,19 +25,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Penn St. Louisville",
         "url": "/game/6645228",
         "network": "ESPN",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "LOUIS",
             "short": "Louisville",
             "seo": "louisville",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "1",
           "description": "",
           "rank": "",
@@ -51,9 +51,9 @@
         "liveVideoEnabled": true,
         "startTime": "6:30 PM ET",
         "startTimeEpoch": "1797550200",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "12/17/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": 501,
         "bracketRound": 5,
@@ -71,7 +71,7 @@
       "game": {
         "gameID": "6645229",
         "away": {
-          "score": "",
+          "score": "1",
           "names": {
             "char6": "WISC",
             "short": "Wisconsin",
@@ -89,19 +89,19 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Wisconsin Pittsburgh",
         "url": "/game/6645229",
         "network": "ESPN",
         "home": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "PITT",
             "short": "Pittsburgh",
             "seo": "pittsburgh",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "1",
           "description": "",
           "rank": "",
@@ -115,9 +115,9 @@
         "liveVideoEnabled": true,
         "startTime": "9:00 PM ET",
         "startTimeEpoch": "1797559200",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "12/17/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": 502,
         "bracketRound": 5,
