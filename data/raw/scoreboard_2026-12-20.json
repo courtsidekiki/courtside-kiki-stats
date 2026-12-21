@@ -1,20 +1,20 @@
 {
-  "inputMD5Sum": "dd20f526ad5dcf336a017fe52fea2d28",
+  "inputMD5Sum": "bbdb2a96df151b1a46bcc4622c2505b9",
   "instanceId": "d41d8cd98f00b204e9800998ecf8427e",
-  "updated_at": "2026-12-20 15:53:04",
+  "updated_at": "2026-12-21 19:57:37",
   "games": [
     {
       "game": {
         "gameID": "6645230",
         "away": {
-          "score": "",
+          "score": "3",
           "names": {
             "char6": "PITT",
             "short": "Pittsburgh",
             "seo": "pittsburgh",
             "full": ""
           },
-          "winner": false,
+          "winner": true,
           "seed": "1",
           "description": "",
           "rank": "",
@@ -25,12 +25,12 @@
             }
           ]
         },
-        "finalMessage": "",
+        "finalMessage": "FINAL",
         "title": "Pittsburgh Louisville",
         "url": "/game/6645230",
         "network": "ABC",
         "home": {
-          "score": "",
+          "score": "1",
           "names": {
             "char6": "LOUIS",
             "short": "Louisville",
@@ -51,9 +51,9 @@
         "liveVideoEnabled": true,
         "startTime": "3:30 PM ET",
         "startTimeEpoch": "1797798600",
-        "gameState": "pre",
+        "gameState": "final",
         "startDate": "12/20/2026",
-        "currentPeriod": "",
+        "currentPeriod": "FINAL",
         "contestClock": "0:00",
         "bracketId": 601,
         "bracketRound": 6,

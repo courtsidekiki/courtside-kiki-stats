@@ -1,0 +1,89 @@
+{
+  "__typename": "Boxscore",
+  "contestId": 6645230,
+  "title": "WVB Boxscore",
+  "description": "Louisville vs Pittsburgh",
+  "sportCode": "WVB",
+  "divisionName": "d1",
+  "gameType": null,
+  "period": "FINAL",
+  "status": "F",
+  "minutes": null,
+  "seconds": null,
+  "teams": [
+    {
+      "__typename": "ContestTeam",
+      "isHome": true,
+      "teamId": "46061",
+      "seoname": "louisville",
+      "name6Char": "LOUIS",
+      "nameFull": "University of Louisville",
+      "nameShort": "Louisville",
+      "teamName": "Cardinals",
+      "color": "#EE2722"
+    },
+    {
+      "__typename": "ContestTeam",
+      "isHome": false,
+      "teamId": "45986",
+      "seoname": "pittsburgh",
+      "name6Char": "PITT",
+      "nameFull": "University of Pittsburgh",
+      "nameShort": "Pittsburgh",
+      "teamName": "Panthers",
+      "color": "#003594"
+    }
+  ],
+  "teamBoxscore": [
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 46061,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "81",
+        "kills": "41",
+        "attackErrors": "20",
+        "attackAttempts": "157",
+        "hittingPercentage": "0.134",
+        "assists": "39",
+        "setErrors": "1",
+        "setAttempts": "157",
+        "serviceAces": "2",
+        "serviceErrors": "7",
+        "serveAttempts": "82",
+        "digs": "62",
+        "receptionAttempts": "83",
+        "receptionErrors": "1",
+        "blockSolos": "2",
+        "blockAssists": "28",
+        "blockingErrors": "2",
+        "totalBlocks": "30"
+      }
+    },
+    {
+      "__typename": "BoxscoreDetails",
+      "teamId": 45986,
+      "teamStats": {
+        "__typename": "TeamStatsVolleyball",
+        "points": "94",
+        "kills": "65",
+        "attackErrors": "27",
+        "attackAttempts": "166",
+        "hittingPercentage": "0.229",
+        "assists": "59",
+        "setErrors": "1",
+        "setAttempts": "166",
+        "serviceAces": "1",
+        "serviceErrors": "10",
+        "serveAttempts": "93",
+        "digs": "77",
+        "receptionAttempts": "75",
+        "receptionErrors": "2",
+        "blockSolos": "1",
+        "blockAssists": "14",
+        "blockingErrors": "0",
+        "totalBlocks": "15"
+      }
+    }
+  ]
+}
